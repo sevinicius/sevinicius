@@ -60,7 +60,7 @@ def cabecalho():
     s.add(f'<g class="e" style="animation-delay:.42s">', s.t(x, 300, "Engenheiro de Software · IA e Agentes", "tit", 27, AMBER), "</g>")
     s.add(f'<g class="e" style="animation-delay:.55s">',
           s.spans(x, 342, [("Construo ", "txt", MUTED), ("IA, automações e agentes", "txtb", TEXT), (" que tiram", "txt", MUTED)], 18),
-          s.spans(x, 368, [("trabalho manual de empresas reais", "txtb", TEXT), (", do app de obra ao robô de live.", "txt", MUTED)], 18),
+          s.spans(x, 368, [("trabalho manual de empresas", "txtb", TEXT), (", do app de obra ao robô de live.", "txt", MUTED)], 18),
           "</g>")
     # esteira
     etapas = ["contexto", "plano", "teste", "código", "revisão", "entrega"]
@@ -185,15 +185,25 @@ def numeros():
 
 
 # ---------------------------------------------------------------- cartões de projeto
-def cartao(s, x, y, w, h, idx, p, cliente=False):
+def cartao(s, x, y, w, h, idx, p, cliente=False, destaque=False):
     slug, nome, tipo, status, frase, fluxo, stack, link = p
-    out = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="{SURF}" stroke="{LINE}"/>']
+    out = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="{SURF}" stroke="{AMBER if destaque else LINE}" stroke-opacity="{.55 if destaque else 1}"/>']
+    if destaque:
+        out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="url(#luzdest)"/>')
     if cliente:
         out.append(s.spans(x + 20, y + 30, [(f"{idx:02d}", "monob", AMBER), ("  ·  ", "mono", DIM), (tipo, "mono", TEXT)], 11.5))
     else:
         out.append(s.spans(x + 20, y + 30, [(f"{idx:02d}", "monob", AMBER), ("  ·  ", "mono", DIM), (tipo, "mono", MUTED)], 11.5))
     pw = largura("monob", status, 10.5) + 28
     cor = COR[dados.STATUS[status]]
+    if destaque:
+        dw = largura("monob", "destaque", 10.5) + 20
+        out += [f'<rect x="{x+w-28-pw-dw:.1f}" y="{y+15}" width="{dw:.1f}" height="22" rx="11" fill="{AMBER}"/>',
+                s.t(x + w - 28 - pw - dw + 10, y + 30, "destaque", "monob", 10.5, AMBER_INK)]
+    if destaque and link:
+        dom = urlparse(link).netloc
+        out += [s.t(x + w - 40, y + h - 24, dom, "monob", 12, AMBER, anchor="end"),
+                icone("lucide-arrow-up-right", x + w - 34, y + h - 36, 14, AMBER)]
     out += [f'<rect x="{x+w-20-pw:.1f}" y="{y+15}" width="{pw:.1f}" height="22" rx="11" fill="{BG}" stroke="{LINE2}"/>',
             f'<circle cx="{x+w-20-pw+12:.1f}" cy="{y+26}" r="3.2" fill="{cor}"/>',
             s.t(x + w - 20 - pw + 20, y + 30, status, "monob", 10.5, TEXT)]
@@ -216,11 +226,20 @@ def cartao(s, x, y, w, h, idx, p, cliente=False):
     return out
 
 
-def grade(nome, titulo, rotulo, lista, cliente=False, extra_h=0):
+def grade(nome, titulo, rotulo, lista, cliente=False, extra_h=0, destaque_primeiro=False):
     W = 1000
     cw, chh, gap, topo = 468, 196, 16, 70
-    linhas = (len(lista) + 1) // 2
-    H = topo + linhas * chh + (linhas - 1) * gap + 24 + extra_h
+    # posições: o primeiro pode ocupar a linha toda; se sobrar um no fim, ele também ocupa a linha toda
+    pos, y, fila = [], topo, list(range(len(lista)))
+    if destaque_primeiro and fila:
+        pos.append((24, y, W - 48, fila.pop(0), True)); y += chh + gap
+    while fila:
+        if len(fila) == 1:
+            pos.append((24, y, W - 48, fila.pop(0), False))
+        else:
+            pos.append((24, y, cw, fila.pop(0), False)); pos.append((24 + cw + gap, y, cw, fila.pop(0), False))
+        y += chh + gap
+    H = y - gap + 24 + extra_h
     s = Svg(W, H, titulo)
     painel(s, W, H, nome)
     entrada(s, dist=14)
@@ -229,15 +248,15 @@ def grade(nome, titulo, rotulo, lista, cliente=False, extra_h=0):
     s.add(s.spans(24, 40, [(rotulo[0], "monob", AMBER), ("  ·  ", "mono", DIM), (rotulo[1], "mono", TEXT)], 12),
           s.t(W - 24, 40, f"{len(lista)} projetos", "mono", 12, MUTED, anchor="end"),
           f'<line x1="24" y1="56" x2="{W-24}" y2="56" stroke="{LINE}"/>')
-    for i, p in enumerate(lista):
-        x = 24 + (i % 2) * (cw + gap)
-        y = topo + (i // 2) * (chh + gap)
-        s.add(f'<g class="e" style="animation-delay:{.08+i*.09:.2f}s">', *cartao(s, x, y, cw, chh, i + 1, p, cliente), "</g>")
+    s.defs.append(f'<radialGradient id="luzdest" cx="100%" cy="0%" r="80%"><stop offset="0" stop-color="{AMBER}" stop-opacity=".12"/>'
+                  f'<stop offset="1" stop-color="{AMBER}" stop-opacity="0"/></radialGradient>')
+    for x, y, w, i, dest in pos:
+        s.add(f'<g class="e" style="animation-delay:{.08+i*.09:.2f}s">', *cartao(s, x, y, w, chh, i + 1, lista[i], cliente, dest), "</g>")
     return s, H
 
 
 def proprios():
-    s, H = grade("prop", "Produtos próprios: " + ", ".join(p[1] for p in dados.PROPRIOS), ("01", "produtos próprios"), dados.PROPRIOS)
+    s, H = grade("prop", "Produtos próprios: " + ", ".join(p[1] for p in dados.PROPRIOS), ("01", "produtos próprios"), dados.PROPRIOS, destaque_primeiro=True)
     return s.salvar("projetos.svg")
 
 
@@ -307,7 +326,7 @@ def linha_do_tempo():
     painel(s, W, H, "ldt")
     entrada(s, dist=8)
     n = len(itens)
-    x0, x1, yl = 100, 900, 96
+    x0, x1, yl = 92, 908, 96
     passo = (x1 - x0) / (n - 1)
     s.css += [
         ".e{animation:sobe .6s cubic-bezier(.2,.7,.2,1) backwards}",
@@ -327,8 +346,8 @@ def linha_do_tempo():
               f'<circle cx="{x:.1f}" cy="{yl}" r="4" fill="{AMBER if ultimo else OLIVE}"/>')
         if ultimo:
             s.add(f'<circle class="pulso" cx="{x:.1f}" cy="{yl}" r="7" fill="none" stroke="{AMBER}"/>')
-        s.add(s.t(x, yl + 42, titulo, "tit", 16, TEXT, anchor="middle"))
-        for j, l in enumerate(quebrar("txt", desc, 13, 168)):
+        s.add(s.t(x, yl + 42, titulo, "tit", 15.5 if n > 5 else 16, TEXT, anchor="middle"))
+        for j, l in enumerate(quebrar("txt", desc, 13, min(168, passo - 16))):
             s.add(s.t(x, yl + 66 + j * 19, l, "txt", 13, MUTED, anchor="middle"))
         s.add("</g>")
     return s.salvar("linha-do-tempo.svg")

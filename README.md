@@ -13,10 +13,10 @@
 
 ## O que eu faço
 
-Sou engenheiro de software em Anápolis-GO e estudo Engenharia de Software na UniEVANGÉLICA. Construo sistemas, automações e agentes de IA para empresas de verdade: o app e o painel que organizam as obras de uma engenharia, um sistema de gestão que atende de barbearia a telemarketing e um robô que faz live sozinho no TikTok. Uso TypeScript de ponta a ponta e trago o resto conforme o problema pede.
+Sou engenheiro de software em Anápolis-GO. Concluí o Bacharelado em Engenharia de Software na UniEVANGÉLICA em 2026, e a formatura é em janeiro de 2027. Sou sócio e dono do [WizTime](https://wiztime.com.br), um sistema de gestão empresarial que atende de barbearias a operações de telemarketing. Construo sistemas, automações e agentes de IA para empresas: o app e o painel que organizam as obras de uma engenharia, o próprio WizTime e um robô que faz live sozinho no TikTok. Uso TypeScript de ponta a ponta e trago o resto conforme o problema pede.
 
 <div align="center">
-<img src="./assets/numeros.svg" width="100%" alt="Em números: cerca de 4 horas por dia de trabalho manual eliminadas na MNS, 88 verificações automáticas no Live Clipe, 9 sites e sistemas no ar e 10 produtos próprios." />
+<img src="./assets/numeros.svg" width="100%" alt="Em números: cerca de 4 horas por dia de trabalho manual eliminadas na MNS, 88 verificações automáticas no Live Clipe, 8 sites e sistemas no ar e 10 produtos próprios." />
 </div>
 
 ## Produtos próprios
@@ -25,7 +25,7 @@ O que eu crio e mantenho por conta própria. A maioria dos repositórios é priv
 
 <div align="center">
 
-<img src="./assets/projetos.svg" width="100%" alt="Produtos próprios: WizTime, Engrama, DelegaAí, Live Clipe, Vini's Maker, Vini Live, Vini Social Mídia, Radar de Cursos, Apuração ao Vivo e Gestor IA" />
+<img src="./assets/projetos.svg" width="100%" alt="Produtos próprios. Em destaque, WizTime, do qual sou sócio e dono (wiztime.com.br). Também: Engrama, DelegaAí, Live Clipe, Vini's Maker, Vini Live, Vini Social Mídia, Radar de Cursos, Apuração ao Vivo e Gestor IA" />
 
 <a href="https://wiztime.com.br"><img src="./assets/botoes/proj-wiztime.svg" height="40" alt="Abrir WizTime" /></a>
 <a href="https://radar-cursos.netlify.app"><img src="./assets/botoes/proj-radar-cursos.svg" height="40" alt="Abrir Radar de Cursos" /></a>
@@ -40,7 +40,7 @@ Do levantamento das informações reais do negócio à publicação, com a ident
 
 <div align="center">
 
-<img src="./assets/clientes.svg" width="100%" alt="Feito para clientes: Obra Digital (MNS Engenharia), Prato Esperto, Vida Nova Social Mídia, Prospector de Sites e os sites Juca Auto Imports, Shopping Car Tuning, Senna Pneus, BMO Perfumes e KF Pratas" />
+<img src="./assets/clientes.svg" width="100%" alt="Feito para clientes: Obra Digital (MNS Engenharia), Prato Esperto, Vida Nova Social Mídia, Prospector de Sites e os sites Juca Auto Imports, Shopping Car Tuning, Senna Pneus e BMO Perfumes" />
 
 <a href="https://pratoesperto.netlify.app"><img src="./assets/botoes/proj-prato-esperto.svg" height="40" alt="Abrir Prato Esperto" /></a>
 <a href="https://github.com/sevinicius/PROSPECTOR-DE-SITES"><img src="./assets/botoes/proj-prospector.svg" height="40" alt="Abrir o repositório do Prospector de Sites" /></a>
@@ -48,7 +48,6 @@ Do levantamento das informações reais do negócio à publicação, com a ident
 <a href="https://shoppingcartuning.netlify.app"><img src="./assets/botoes/site-shoppingcartuning.svg" height="40" alt="Abrir o site da Shopping Car Tuning" /></a>
 <a href="https://sennapneus.netlify.app"><img src="./assets/botoes/site-sennapneus.svg" height="40" alt="Abrir o site da Senna Pneus" /></a>
 <a href="https://bmoperfumes.netlify.app"><img src="./assets/botoes/site-bmoperfumes.svg" height="40" alt="Abrir o site da BMO Perfumes" /></a>
-<a href="https://kf-pratas.netlify.app"><img src="./assets/botoes/site-kf-pratas.svg" height="40" alt="Abrir o site da KF Pratas" /></a>
 
 </div>
 
@@ -69,7 +68,7 @@ Eu passo correndo e acendo cada dia que teve código. O gráfico se atualiza soz
 ## Linha do tempo
 
 <div align="center">
-<img src="./assets/linha-do-tempo.svg" width="100%" alt="Linha do tempo: 2023 UniEVANGÉLICA; dez/2025 Alfasu, full stack; jul/2026 MNS Engenharia, Obra Digital; 2026 WizTime; hoje Engrama e DelegaAí" />
+<img src="./assets/linha-do-tempo.svg" width="100%" alt="Linha do tempo: 2023, começo do Bacharelado em Engenharia de Software na UniEVANGÉLICA; dez/2025, Alfasu, full stack; jul/2026, MNS Engenharia, Obra Digital; 2026, sócio e dono do WizTime; 2026, faculdade concluída; janeiro de 2027, formatura" />
 </div>
 
 ## Contato

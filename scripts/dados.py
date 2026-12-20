@@ -16,8 +16,8 @@ STATUS = {
 
 # slug, nome, tipo, status, frase, fluxo, stack, link público (ou None)
 PROPRIOS = [
-    ("wiztime", "WizTime", "produto próprio, em sociedade", "em produção",
-     "Gestão empresarial modular: agenda com vários profissionais, atendimento no WhatsApp que marca horário sozinho, financeiro e relatórios.",
+    ("wiztime", "WizTime", "sou sócio e dono", "em produção",
+     "Gestão empresarial modular que atende de barbearias a operações de telemarketing: agenda com vários profissionais, atendimento no WhatsApp que marca horário sozinho, financeiro, caixa, clientes e relatórios.",
      ["agenda", "WhatsApp", "financeiro", "relatórios"], "NestJS · PostgreSQL · React", "https://wiztime.com.br"),
     ("engrama", "Engrama", "produto próprio", "alpha",
      "Memória para as IAs que você já usa: lembra decisões, clientes e projetos sem você explicar tudo de novo a cada conversa.",
@@ -69,7 +69,6 @@ SITES = [
     ("Shopping Car Tuning", "peças de tuning e agenda do lava-jato", "Anápolis-GO", "https://shoppingcartuning.netlify.app"),
     ("Senna Pneus", "rodas, pneus e centro automotivo", "Anápolis-GO", "https://sennapneus.netlify.app"),
     ("BMO Perfumes", "catálogo de perfumes árabes e nicho", "Anápolis-GO", "https://bmoperfumes.netlify.app"),
-    ("KF Pratas", "joias e semijoias em prata", "loja on-line", "https://kf-pratas.netlify.app"),
 ]
 
 STACK = [
@@ -82,9 +81,10 @@ STACK = [
 ]
 
 LINHA_DO_TEMPO = [
-    ("2023", "UniEVANGÉLICA", "Bacharelado em Engenharia de Software, em Anápolis."),
+    ("2023", "UniEVANGÉLICA", "Começo o Bacharelado em Engenharia de Software."),
     ("dez/2025", "Alfasu · GMT Admin", "Full stack em gestão de consignado e pagamentos."),
     ("jul/2026", "MNS Engenharia", "Freela que virou a Obra Digital, app e painel de obras."),
-    ("2026", "WizTime", "Gestão empresarial modular, produto em sociedade."),
-    ("hoje", "Engrama e DelegaAí", "Memória e agentes de IA que entregam trabalho pronto."),
+    ("2026", "WizTime", "Sócio e dono do sistema de gestão empresarial."),
+    ("2026", "Faculdade concluída", "Engenharia de Software na UniEVANGÉLICA."),
+    ("jan/2027", "Formatura", "Colação de grau na UniEVANGÉLICA."),
 ]
