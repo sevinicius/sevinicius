@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="133" height="40" viewBox="0 0 133 40" role="img" aria-label="KF Pratas">
+<title>KF Pratas</title>
+<defs>
+<style>
+@font-face{font-family:'vf-tit';src:url(data:font/woff2;base64,d09GMgABAAAAAATcABAAAAAACDQAAASAAAEAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgXgcKgZgP1NUQVRWAFwRCAqGQIU0ATYCJAMkCxQABCAFgTIHIAwHG3wGUZRQzs4APxMylcEei80tnhTlnFPJYitqEX/tk7vi4fv9aOfe/9ZE0g5NPaon0waVJZOImpiuqRE9FCp/CC+9a530ayjtnALW5PwE9D8ArMAEjNCd/8vpjaVj+b2PZ3Bmu7FxzKlZHlCEFx/Q8QHVgdUGtah0U7HC9pUSS5LpseAKtANSCE1CoNW8DbnP0t4dMN7C4yIAowL1f4G46R8TAegQCEVqllqtC3wf06BxIVUahFJ/KzQgXUeFO3I0aeQNK6Gf2WZAN6v+Vy948ac/fvhcx/8vuG1Wfd9Hb5k6O+M3rxNtMyXhUYNKo/9+mdfqsVQ0zK5etIxx74Z7yZ35TQP5Mr0AcBT/xLgIVGMr2dbYUErKggCA3cftXcGWaY+qN/8/UV5EFQKyI19hWocQmlXoV2Fd3o2KTYF4ej0uCKZ4GhgUB0Nq1GtSQLQbRggZfa4DQhLN+Q0kzvEIujhU6NTs9uq0A+w4w8XVuINiPlH/tWrRrF61heMrhKj/60JoAb3oIrqJMwCAAopKSCmEoJTm8VLKiQQ5qORZONX4PKhJVD4kagbvEpiNlgKeHZOjo6MwewQp6etj9xw8iZaeXgfGlpaGeFBqlMoTkkAAJIE6S3GWHJIQ2nVtWxuUXj9/XcADsXDcIRAEYBAtJcPsUn8i13MGuHYNcU8PHiUEAbN3L5KtFhdHYfYGUnJqjduzc5dM5kJAA94FkBZCEGm7dg0rXVyd5POUqJvb25sbAtZRSkoUoGS+H/0c7gMLSMm5a8IALyEu7Ahizeun0dKzMHvkQHOBIHZgtm1XwL1l4sw+sQQM72vMXz+/3Y4u24IQwdDFUT5QByhAPnAmpYtcoG/PQvXj34/dh610rPLvaimpaGmpKB3JFqE7edWKjWuOi0TcvUFlne7II5IgKCHgT0fjyA0s6yrrbL8lpCWkiqR2p179jVLimLGFo5LnSN+2Fm7vgZlcJSnbcqTKmP5Wr+8VSbl32pJXW++/kZWYOmtLHTN9EwPL1qguI38Bax1JL30Hi6AiDf+nK3WVdWCSnJmIlImKHO/nw1yNHM1qbAIFcnys3JEZoq3rxjKubEr2uIpSgMshMWhFZS2aqUttQsGyoG5sJ4EGsaXZkouhve+fd1I8laHcgjFgJ2RIWmKlMZf0MJNWRfDH1E00GoySscLmzm9BJA0PNgIzi5TSlJqXVeDlYZs3CgiyYzcWC1ZQUbPylbYywcUMTSvjxWQes4rIvuZiI2dggbbsl63l1bVsgqQABertesT/mS0MV2L+po+YusbnnUG6LS4syip1I/+lBAWogUDYc6P99fNLTNv+NVfVX/jeYdcLf45dGtdRn19lbqBRguA/zuQHBqXrWLBmW3LTgTz4wh/gZ857gXh8tDPHTcamkv2B3GK7ciBstyZnUYrSInVSK4JhnSC0WwSp1QZo1mwb3I7vu6w+7Y5x5S9QvDC4GE6ixAnmCxdG2EPBUvjD+AsWKEgcTDA/cYKYihTGj6ot2kVHkWKE669GCdRtbcj5T/E//6UcAAA=) format('woff2')}.tit{font-family:'vf-tit',sans-serif}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+</defs>
+<rect x="0.5" y="0.5" width="132" height="39" rx="19.5" fill="#171915" stroke="#3A3E35"/>
+<g transform="translate(18.0,11.0) scale(0.7500)" fill="none" stroke="#ECEAE2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></g>
+<text x="44.0" y="25.0" class="tit" font-size="13.5" fill="#ECEAE2" >KF Pratas</text>
+</svg>

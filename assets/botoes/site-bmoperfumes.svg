@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="40" viewBox="0 0 168 40" role="img" aria-label="BMO Perfumes">
+<title>BMO Perfumes</title>
+<defs>
+<style>
+@font-face{font-family:'vf-tit';src:url(data:font/woff2;base64,d09GMgABAAAAAAW4ABAAAAAACfAAAAVeAAEAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbglocKgZgP1NUQVRWAGwRCAqIdIc/ATYCJAMwCxoABCAFgTIHIAwHGwUIo6KC8pfsLxeik607mF5Ntg6OGhrWK5oWo33V3E7jS/9r02mihMXqMTiLIForq3vmMESgECWiQxCOUOjoSDQyLpI1yfz68Od6f03j4YDbk66CF5GmR3KDOVcC3mIu2nEi+ob+B1iHXYX/JQBo0nQ/9vWlq5FrAkrFJsYwhKYTl+P/rY/hmgYBJzLmsDHWeRdgYmlUvjdIgHFcgIHn/t6gu1HfAvjVQwQGA1IIfSHQN9tKuc07vSBe9KcGogp/RcuFeGgg4CmqpKa+tT9ow1UUE003VyiKjq7Ql0IPoYv0VsUHn/V1ARVVCxCK0DmscApVF9C35tFAPVDa4s1mD/V/dNpa1m3oCxnFYEe5Re+eqq31hrI82dJR243lVUXnmo9JIdyemhtzTUs+zMOAvfEN4ySUUCUHtVu1pqx3feLN+08P/E13q/QM/Kfej+cIyCH5GtMNEUJXwWgFi+WVbjwI4M75KSN44k6aTQRKbSNNFRCDjUcIGaOcByGJbn7C6hX1Ec+vDoORhivSdFuc3SRqo7mROnEVg8MneLNp3pwuLRrUF4IEUqPZMGoYzIjxGEncA+I3+HoFVRFSCnortXYnj+6RDh/FQE1PsGC6JIMssz1hdc/qm5khoQI6dEyOQkk++wjCfX10w+AhKsfrji0tDTGjVeUeFoBbd3ri4Ls7ZIBcQsKQoimEmwUeM1a4cpatHGV/PMRCChIOh07U3EGNwzAZlVAN51Xg/fax40yzHpFFOg+nFKjG7nS82l7sYhJ4VovK4mgrY9+2VapFbdG9vjdmBup2yaLC3cgJwkvgcD8/IHiwGh1+a4TO77mTqfcAYgnb6PPaHZdCIJcMpVkoFJfop+8GFjbbmEt5l2AXOxxj8/oxKqeQRg4UbgzbuVeYvWuZ8AX78v/78+0bFNo/xKCFOWdsdRbHqTONciRU3nd34vVl/j3963Y1VDbMf6UoKa2oKC3pls1NcnhrSMs4x0iOvXogMEq3YOZO4OBn9ychsmACBnVUap50eiK82uKCiB5fPqUnobOVvrKqWZyAY3tsmyYmLGkmbpHhFmJmKCwioiWgmwIM6h5m/xBM/bmsKyaGpLswZRMixBD4kBtGi1k5CGfYxFs1lZu5GET5HUSzbO1FM60dYkV1YuQNZPm9DU0FAo3k5WWNctL3M1akt2t+BUZWYuqMDJR11bTVDVqjujT92Y2UBZzUzPWDiuT9P63UVdYBGXIdXz59PV4fDQ2eQB1zb2ENdTdBdXO2SAKjJjxLHbyvdsw6WtwCSRymCnZGlupsEYWvNdOZ/NharZhAkJVtcAURjeMHaTaxDUseBQljhmjS7Kh+Vo5IXmazx4iLKrACmsZ7caCP5kzMQltAXPI5t4UQ1StpCwN+MdF/otp0vto0VVCeWl+GnfuR1ZrgR/mTIo2BLv0DmK0JvwNNSJa0REOkJ2CvKySDeH8gbCKSpxCI5dKz+gWoyeXtaTFH3UhBBcF5EXEWZtp5zYAgUzot3mBxaVlDXyFDbW9eDZ3KeF7hDzTcIj8YaXEZjoEmdNdGYnKKxkGC4De5m2taJmc1pamYkQRbyQ2lHunnStnn8cPUl+JWevw1oHkrELa8/HT7pyel2r9uKb/gyxDTH/zcd8VmTHNeIqgztCUIvjZLedODG9IFRBg2OB/Ykd12lNZIPbUsM76KpllRYkwZsDHGbEw2U9Mfpq8IDLZKBQGO6jiKFrUnDSUXCsYbygyDzWWmvpXMrq51wGBk231GGWyfh1hqVvENrjqTXMhXkd3Iaw6xrxjjTmUmX29kglRLq/IrVs8pvmgN6nl2WhDXtLVS4btorD4B) format('woff2')}.tit{font-family:'vf-tit',sans-serif}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+</defs>
+<rect x="0.5" y="0.5" width="167" height="39" rx="19.5" fill="#171915" stroke="#3A3E35"/>
+<g transform="translate(18.0,11.0) scale(0.7500)" fill="none" stroke="#ECEAE2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></g>
+<text x="44.0" y="25.0" class="tit" font-size="13.5" fill="#ECEAE2" >BMO Perfumes</text>
+</svg>

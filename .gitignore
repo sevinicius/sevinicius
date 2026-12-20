@@ -1,0 +1,4 @@
+fontes/.cache/
+.playwright-mcp/
+dist/
+__pycache__/

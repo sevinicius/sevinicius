@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="131" height="46" viewBox="0 0 131 46" role="img" aria-label="Portfólio">
+<title>Portfólio</title>
+<defs>
+<style>
+@font-face{font-family:'vf-tit';src:url(data:font/woff2;base64,d09GMgABAAAAAAR4ABAAAAAACEQAAAQcAAEAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgjocKgZgP1NUQVRWAHQRCAqFWIRNATYCJAMyCxwABCAFgTIHIAwHG4MGAJ4FORlvKuVw0dob2wIifjZZ1I+gWovKqukFOmDSBOhQ3klGJzD8PWkGo8aiPKo6mYWJM/TSz+h/AHXYIf/zl9Obszbewpbj2I++tnENyzDARD81ppXlBRZYByhZwJLtQhN79karrrsR/88l0AekFCqhoSMEumaxxW0MDI+H5OWc+kpIKlD/LxCXCmorIYxAKFJb6tqIjMBQTGHMkj1SVJraOlKig9BEaCM0kG6C4SU2Q0gbAOr/RHJyCtV/xEcQEap/gV6l+m/DHz2zpxVsiGnoGTINGllVI542NMVfWpWCWaGlYRUpyeZ6uuYwnh6vTDoUKLmGOw4B8jGXDNhh+DgN23ADstdslJKS7VXwC6w7GB6L06b5XK39B+UhTQMCcpBvAdNICKGtwig8FuGuVde1Erh+sb6YOHG9qLieSGoaQRNB9I0DIWSMRD4ISbTzE4BEGSIOMmdBejr+nCZaoRLlqtSq97n+H8SfXu+x3FJLLLLQAvKI2y9E/b+hCAMwAWreN0RFjhpSJGMcQsY3I0Qp7UkKTJuxYVKKauLskIBEOS8h0D82Sj1iY+hOXLlrm11NPVtFR9evl0/cdEls7MoJ3dsPH96skkRiTx5Rz0NR0V15cG3p5v373XgBsdKrunGIDp7cSz3nHsF4k4Nbr4qOHkb3lg0GYuhmry/77Z4bffjwIR8VBOqHx25p4m52R6/fd/OBGF/19L7tGWxQiN94EELTEJeJukfEDm1TS2rp6bp5Ym1xSAnrz2eNnqSeU2JjJ9B9PGt9oQDbj38/rkkLcgkaeOG01MbJycYqvUdH+NK9LXJK+5UkHr74rgR3RKroNGoaaBQIC+5WxtajtfPBgS5+7j4egcuqV3sVaAS7GCa7RwQUDzsUvP7wdmoexXvjSiYFZZNeLp9kfjJK19EyRLFGpKd6g5pmlZ5K+J+orx6MhtdgWgJrPk9+xuJBVJOnX2t6un9Ls3t4Lnj4b5IZ0NriGlhqZK8aZO+kHl5sauh3P8QhwScJXiF+47CsoL9hgp+xrWjOy8ZiQQdJwzpt/+i3sncsNr3gzXaqsJL+5t71jW3o93d9pj9NV9bo8cD/BkoPm57VnXnWdOFZvRlncSemOnjdDATngKGpN4lyUvBVW/q+YziwDPyaLzGzThfu27vHAmH9O8uuqiwp96/CfPUf8OMgbB3AvztvTyBR38hs7htoShAcPJSPOgjZVRBW6aNdBGbnmxGjUAhJy4w1IW5lOvQSxfZaVuHj/AlGkUcYWISZiVc9LAVajuNF6UhDyBOCcSS90DfHS10rvLa2lWSf3fhcIyFup1gFijQol6NWlGr1SuTJUU5bnRKtCiQpUKJIsXpJSuSrV8xXlXL5bNlzIfJ4QwX/bTxQL8+WW3xH/wfGJgAAAA==) format('woff2')}.tit{font-family:'vf-tit',sans-serif}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+</defs>
+<rect x="0.5" y="0.5" width="130" height="45" rx="22.5" fill="#F2A93B" stroke="#F2A93B"/>
+<g transform="translate(18.0,14.0) scale(0.7500)" fill="none" stroke="#2A1A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+  <path d="M2 12h20" /></g>
+<text x="44.0" y="28.0" class="tit" font-size="14.5" fill="#2A1A00" >Portfólio</text>
+</svg>

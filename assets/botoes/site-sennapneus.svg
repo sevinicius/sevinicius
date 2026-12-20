@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="40" viewBox="0 0 154 40" role="img" aria-label="Senna Pneus">
+<title>Senna Pneus</title>
+<defs>
+<style>
+@font-face{font-family:'vf-tit';src:url(data:font/woff2;base64,d09GMgABAAAAAAWEABAAAAAACPgAAAUqAAEAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgiocKgZgP1NUQVRWAGwRCAqHQIY5ATYCJAMkCxQABCAFgTIHIAwHG0MHID4E8IZM6ndQjGAxoqm11QSxjLh3GjaMNU9bfufnNohozarunTAeAMp7BFZ3rJInUggSQSgiyerdK8r/+Pe774OJ8pYnYuq0xgNx795fjYmTLC4L4yibGOhYIJsD6xKL8zSeOjxNojDgwBNpUVjG1yMf7hf8tLPS9Hmpi6LECp+9RgMZ/vaCjDYf/lzvDxusaECB44H4KMqiL/OH2AFebiH09z8ArMAqtJ//y+mNWRvDW5hBgSYy9qAxpnA0DX/PxwLKJAwDg0BSN8aWCUHg6a5fRcCXIMALAJQQDkKAW7lW2hpt4QBUw2UJUUDFAI6MmcGquCggoKkYyii34eUwAzCFWpUrhalYbBxu6L9bBjvEFIiQUD2hDGQ4FXKyUO7vpD5ByhAcCjbQkvskcakoJUO04kTuB/Z3+KYLNsGDW7MzWPrqBrnsksPQo5ulWamaZMkCAMMhugEbdCHNBZjggqWHXKAOmrfbjFF00lX7AcO6Fnawo9iu6Nz/Y2bkIEAAWtSjgGI+QjhZIMoC9XSyNT4NAfb0E0IQRaZrQhIQQdmFFRKAFEgCITSIsBIgFJLRhwBQDOyS63OMuYCwIIsqNpU9X4GixEv8Q36H/1Pt9TjtZlPCEkIG6C4D4SIgDHyQNiAX0GOclJKKyhMwsTM/hlGqpxVlkWd1xPrMcp/NOy+D9CpZ9Mw+psep756YkDLxAAOGj5XseaTnxsrKCGsinqwgvVx2+3bG0+h5Q90zbR6zLHPD35X2nbvMk72W0jvd+L+oZ1CI2KMlTfvU2pGcOWX0PLr2vuzgrExU+/b5fsyd5fE8w1sbkujeRxx6vjcVoDZuog5K52SX16fZIdhw82B38wr0PPId5zDdo29nLkVWdPS/ezzUjfrfKhkt4+3M0bEjdHss8cz0nA9tgeasXh4GveIsWyS0PC/sWzdPS+VKepOjVRPPSwVN29RZsTeFvnoovT8rEsujM/xv+/lbC5IVd+A+Q+mo1t9fZ1HVuPAu8LLKyrLSHrm8dHwfE2FeSPDN44MZ22nFypvEJcgZSLBPTsK1+3GLSVDV19DVNGqPubSb00RVyEXD0jCkRLHfrkerG2BEcdhqVhN5YQu6LCGK9khLSRx+iasYfYbVP6XMxSUMlTQ0XBJk7e2TZHVdKXsd1hqszSscv1PRs+Po2ZW5ylxMykRFQ9slUwbu++pG8Arryoqz/eHNsd0mnEV1SscSncXX/kjH2dFLW/jKSgfZuvEjxmZsabYaVldDt9vdXJAcEskwu53LxBX/P1dWbxBccSBX1FshYGjA76elxResZ+krqqXpIaxpyRGNGXsSNWU46mc3pafDK5TCZa7kYGKtyRFVfB8OLAEc7VMFDGle7mYgfBqTiZC8m2dWEdOyT2sykxLRYXdQ/CBUVJxFfzNnRLSwkvBirbGx0i8OmRBzBh3+UElZeWN/EWNdX34tvepEK/oSNmI/CXzbNSfYjOF8bL2CsmmIMPwqLlyQkc1dG5hQbyLFUfbKGOn6vm17u67S3oZsIAgAOQSI4ber+4Ql1B2/i6yfgM/FCecB+NF50QCF//uW6mOAnQIQnC1+nQdQCtaAMIfrZ2J02NW+ygBqQn0EQm3Kwii0Qw4Kw0CUfQECXAYxAARBDvOhSexC+dFVE0jyC4JXpaC4tQpOnDpgLz7y1AheE9kJFCxRBF9xrMVIEMqfr5jgsQPtaQI5C6zlYCESwIQKkMDoiRaRktOe6rCSUnEi00Nopiu3q1XnXck5Zh8=) format('woff2')}.tit{font-family:'vf-tit',sans-serif}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+</defs>
+<rect x="0.5" y="0.5" width="153" height="39" rx="19.5" fill="#171915" stroke="#3A3E35"/>
+<g transform="translate(18.0,11.0) scale(0.7500)" fill="none" stroke="#ECEAE2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></g>
+<text x="44.0" y="25.0" class="tit" font-size="13.5" fill="#ECEAE2" >Senna Pneus</text>
+</svg>
